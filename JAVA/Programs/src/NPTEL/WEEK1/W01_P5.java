@@ -1,0 +1,19 @@
+package NPTEL.WEEK1;
+import java.util.Scanner;
+public class W01_P5 {
+	public static void main(String[]args) {
+		double width ;
+		double height;
+		Scanner in= new Scanner(System.in);
+		width=in.nextDouble();
+		height=in.nextDouble();
+		double perimeter=2*(width+height);
+		double area=width*height;
+		
+		
+		System.out.printf("Perimeter is 2*(%.1f + %.1f)=%.2f\n",height,width,perimeter);
+		System.out.printf("Area is %.1f*%.1f=%.2f",width,height,area);
+		in.close();
+	}
+
+}
